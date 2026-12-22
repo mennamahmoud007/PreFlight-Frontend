@@ -968,6 +968,10 @@
         width: 100%;
     }
 
+    .final-cta .primary-button {
+        min-width: 0;
+    }
+
     .project-panel-content {
         padding: 18px;
     }

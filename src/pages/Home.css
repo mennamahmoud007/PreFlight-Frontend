@@ -61,23 +61,26 @@
 }
 
 .logo-mark {
-    width: 32px;
-    height: 32px;
+    width: 36px;
+    height: 36px;
 
     display: flex;
     align-items: center;
     justify-content: center;
 
-    background: #5DA9FF;
+    overflow: hidden;
+    background: transparent;
     color: #080D18;
 
-    border-radius: 8px;
+    border-radius: 0;
     flex-shrink: 0;
 }
 
-.logo-mark svg {
-    width: 18px;
-    height: 18px;
+.logo-mark img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    transform: scale(2.4);
 }
 
 .home-nav {
